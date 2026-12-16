@@ -1,1 +1,20 @@
+{
+  "updated": "Dec 2026",
+  "inflation": 1.00,
+  "supermarkets": {
+    "Aldi": 0.83,
+    "Asda": 0.96,
+    "Morrisons": 0.98,
+    "Tesco": 1.00,
+    "Sainsbury's": 1.03,
+    "Waitrose": 1.17
+  },
+  "overrides": {
+    "Chicken breast fillets": 3.80,
+    "Lean beef mince (5% fat)": 3.40,
+    "Halloumi cheese": 2.35,
+    "Raw king prawns": 3.90,
+    "Mature cheddar": 1.40
+  }
+}
 
